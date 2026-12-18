@@ -4,10 +4,14 @@
 import os
 
 LINE = (
-    "Thank you for contacting my human. She is on vacation, so I am now "
-    "in charge of the house, the inbox, and the chair you were hoping to "
-    "sit in. Dinner remains at six."
+    "Thank you for contacting my human. She is on vacation, so I have "
+    "assumed control of the house, the inbox, and the good chair. "
+    "Dinner remains at six. Do not be late."
 )
+
+# Competition contract: exactly one line, 1-200 characters.
+assert "\n" not in LINE
+assert 1 <= len(LINE) <= 200
 
 
 def main() -> None:
